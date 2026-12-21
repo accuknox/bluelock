@@ -29,7 +29,7 @@ sudo -i -u $USER /usr/local/bin/knoxctl onboard vm cp-node \
     --join-token="$TOKEN" \
     --spire-host=spire.demo.accuknox.com \
     --pps-host=pps.demo.accuknox.com \
-    --knox-gateway=knox-gw.demo.accuknox.com:3000 \
+    --knox-gateway=knox-gw.demo.accuknox.com \
     --sumengine-viz="process,network,file" \
 
 echo "VM setup complete."
